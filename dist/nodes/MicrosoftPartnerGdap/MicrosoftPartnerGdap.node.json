@@ -1,0 +1,18 @@
+{
+    "node": "n8n-nodes-microsoft-partner-gdap",
+    "nodeVersion": "1.0",
+    "codexVersion": "1.0",
+    "categories": ["Development", "Developer Tools"],
+    "resources": {
+        "credentialDocumentation": [
+            {
+                "url": "https://mspcopilot.io/apidocs/microsoft-partner-gdap#credentials"
+            }
+        ],
+        "primaryDocumentation": [
+            {
+                "url": "https://mspcopilot.io/apidocs/microsoft-partner-gdap"
+            }
+        ]
+    }
+}
